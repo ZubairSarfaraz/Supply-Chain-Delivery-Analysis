@@ -11,9 +11,7 @@
     <img src="https://img.shields.io/badge/DOMAIN-SUPPLY%20CHAIN-0EA5E9?style=for-the-badge" alt="Supply Chain" />
     <img src="https://img.shields.io/badge/FORMAT-PDF%20REPORT-DC2626?style=for-the-badge" alt="PDF report" />
   </p>
-  <p>
-    <a href="Supply-Chain-Delivery-Analysis.pdf"><strong>📄 View the Full Project Report</strong></a>
-  </p>
+  
 </div>
 
 ---
