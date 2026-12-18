@@ -157,9 +157,6 @@ These are analytical recommendations, not proof of the underlying causes of dela
 | [executive-overview.png](executive-overview.png) | Page 1 — Executive Overview |
 | [delivery-operations.png](delivery-operations.png) | Page 2 — Delivery &amp; Operations Analysis |
 
-## ⚠️ Project Scope &amp; Transparency
-
-This repository contains the supplied PDF report and image exports of its two pages. The original editable **Power BI `.pbix` file** and underlying source dataset are not available for inclusion. Therefore, this repository is a documented dashboard/report portfolio project; it is **not presented as a fully reproducible Power BI project**. The metrics and findings above are transcribed from the report, and the underlying calculations cannot be independently re-run from the files provided.
 
 ## 👤 Author
 
